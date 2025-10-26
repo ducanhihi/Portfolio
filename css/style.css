@@ -43,8 +43,8 @@ body {
 
 .logo a {
     color: var(--text);
-    font-weight: bold;
-    font-size: 1.5rem;
+    font-weight: 700;
+    font-size: 1.6rem;
     text-decoration: none;
 }
 
@@ -90,12 +90,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 3rem;
     flex-wrap: wrap;
-}
-
-.hero-subtitle {
-    color: #0d2a4d;
+    gap: 3rem;
 }
 
 .hero-text {
@@ -217,8 +213,78 @@ body {
     margin-right: 0.3rem;
 }
 
+/* CONTACT */
+.contact {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.contact-intro {
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group textarea {
+    padding: 0.75rem;
+    border: 1px solid #333;
+    border-radius: 4px;
+    background: var(--secondary);
+    color: var(--text);
+    font-size: 1rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+}
+
+.success-message {
+    color: #10b981;
+    border: 1px solid #10b981;
+    background: rgba(16, 185, 129, 0.1);
+    padding: 1rem;
+    border-radius: 4px;
+    display: none;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 4px;
+    display: block;
+}
+
+.success-message.show {
+    display: block;
+    animation: slideIn 0.3s ease;
+}
+
+
 /* FOOTER */
-.footer {
+footer {
     background: var(--secondary);
     text-align: center;
     padding: 1.5rem;
