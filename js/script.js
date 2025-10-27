@@ -16,6 +16,7 @@ const emailError = document.getElementById("emailError");
 const messageError = document.getElementById("messageError");
 const successMessage = document.getElementById("successMessage");
 
+/* Contact*/
 btnSubmit.addEventListener("click", (e) => {
     e.preventDefault();
 
@@ -55,9 +56,13 @@ btnSubmit.addEventListener("click", (e) => {
     if (isValid) {
         successMessage.textContent = "Thank you!!!";
         successMessage.classList.add("show");
-        nameElement.value = "";
-        emailElement.value = "";
-        messageElement.value = "";
+        localStorage.setItem("name", nameElement.value)
+        localStorage.setItem("email", emailElement.value)
+        localStorage.setItem("message", messageElement.value)
     }
 });
 
+function myFunction(event) {
+    event.preventDefault();
+    document.body.classList.toggle('light-mode');
+}

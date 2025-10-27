@@ -4,7 +4,21 @@
     --accent: #0f3460;
     --text: #fff;
     --text-light: #b0b0b0;
+    --nav: white;
     --transition: 0.3s ease;
+    --btn-hover: #4c627c;
+
+}
+
+.light-mode {
+    --primary: #eeeeee;
+    --secondary: #f0ebeb;
+    --accent: #555555;
+    --text: #000000;
+    --text-light: #555555;
+    --nav: black;
+    --btn-hover: #757b83;
+
 }
 
 * {
@@ -52,16 +66,19 @@ body {
     display: flex;
     list-style: none;
     gap: 2rem;
+    height: 100%;
 }
 
 .nav-link {
     color: var(--text-light);
     text-decoration: none;
     transition: var(--transition);
+
 }
 
 .nav-link:hover {
-    color: var(--accent);
+    color: var(--nav);
+
 }
 
 .hamburger {
@@ -119,7 +136,7 @@ body {
 }
 
 .btn:hover {
-    background: #0d2a4d;
+    background: var(--btn-hover);
     transform: translateY(-2px);
 }
 
@@ -155,8 +172,9 @@ body {
 
 /* PROJECTS */
 .projects {
+
     padding: 5rem 0;
-    background: var(--secondary);
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
 }
 
 .projects h2 {
@@ -217,6 +235,7 @@ body {
 .contact {
     padding: 5rem 0;
     text-align: center;
+
 }
 
 .contact h2 {
@@ -263,11 +282,9 @@ body {
 
 .success-message {
     color: #10b981;
-    border: 1px solid #10b981;
-    background: rgba(16, 185, 129, 0.1);
-    padding: 1rem;
     border-radius: 4px;
     display: none;
+    font-size: 50px;
 }
 
 .error-message {
@@ -285,7 +302,7 @@ body {
 
 /* FOOTER */
 footer {
-    background: var(--secondary);
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
     text-align: center;
     padding: 1.5rem;
     color: var(--text-light);
